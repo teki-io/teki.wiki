@@ -6,6 +6,8 @@
  - [x] weekly
  - [ ] daily
 - [x] As an employer, I see the different color between assigned shift and unassigned shift.
+- [ ] As an employer, I see the shifts ordered based on shift template order
+- [ ] As an employer, I can drag and drop to reorder the shifts within the same day 
 
 #### Scheduling Shifts
 
