@@ -1,0 +1,2 @@
+- [x] i18n
+- [ ] As an employer and employee, I can update my settings and save it in backend  
