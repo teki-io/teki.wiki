@@ -3,8 +3,8 @@
 - [x] As an employee, I can see shifts assigned to me
 - [ ] As an employee, I can switch between monthly view, weekly view and daily view.
  - [x] monthly
- - [] weekly
- - [] daily
+ - [ ] weekly
+ - [ ] daily
 - [x] As an employee, I can see the shift name and shift time
 
 #### Reacting to shifts
