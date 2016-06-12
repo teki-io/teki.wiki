@@ -6,4 +6,4 @@
 
 #### [Settings](https://github.com/teki-io/teki/wiki/Settings) - 1/2
 
-#### [Shift Settings](https://github.com/teki-io/teki/wiki/Shift-Settings) - 2/4
+#### [Shift Settings](https://github.com/teki-io/teki/wiki/Shift-Settings) - 3/4
